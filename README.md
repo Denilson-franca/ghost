@@ -6,7 +6,7 @@
 
 by Denilson França · [github.com/Denilson-franca](https://github.com/Denilson-franca)
 
-Ghost é um console de pentest para terminal. Ele reúne **219 ferramentas em 21 categorias** em uma única interface, do reconhecimento à pós-exploração: você busca, lê o que a ferramenta faz, instala e executa sem sair do terminal.
+Ghost é um console de pentest para terminal. Ele reúne **mais de 210 ferramentas em 21 categorias** em uma única interface, do reconhecimento à pós-exploração: você busca, lê o que a ferramenta faz, instala e executa sem sair do terminal.
 
 > **Uso autorizado.** Utilize somente em sistemas próprios ou com autorização por escrito.
 
