@@ -1,0 +1,18 @@
+# docker-compose.yml
+# Run the interactive TUI:  docker compose run --rm hackingtool
+
+services:
+  hackingtool:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ghost:latest
+    container_name: hackingtool
+    stdin_open: true
+    tty: true
+    # Persist tools installed at runtime across container restarts.
+    volumes:
+      - hackingtool_data:/root/.hackingtool
+
+volumes:
+  hackingtool_data:
