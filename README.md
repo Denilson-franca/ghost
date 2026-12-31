@@ -41,8 +41,8 @@ Em uma máquina nova, rode o `pip3 install` sem `--no-deps` na primeira vez, par
 | `hackingtool --classic` | abre o modo texto, com `/find`, `/goal` e painéis tmux |
 
 
-- [Guia de uso](file:///home/ghost/Documents/ghost/docs/HOW-TO-USE.md)
+- [Guia de uso](docs/HOW-TO-USE.md)
 
-- [Lista de ferramentas](file:///home/ghost/Documents/ghost/docs/TOOLS.md)
+- [Lista de ferramentas](docs/TOOLS.md)
 
 

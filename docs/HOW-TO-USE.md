@@ -27,7 +27,7 @@ Step-by-step walkthroughs of the console. Every step below is something you type
 
 ## 1. First run
 
-1. Install it (see the [README](file:///home/ghost/Documents/ghost/README.md#instalação)). From a checkout, the quickest path that puts `hackingtool` on your PATH is:
+1. Install it (see the [README](../README.md#instalação)). From a checkout, the quickest path that puts `hackingtool` on your PATH is:
 
 ```
 git clone https://github.com/Denilson-franca/ghost.git
@@ -51,7 +51,7 @@ hackingtool
 | `~/.hackingtool/history` | your `↑`/`↓` command history |
 
 
-4. You land on the banner + prompt. The header line tells you what you have: OS, IP, and `22 categories · 219 active · 44 archived` (that count includes the built-in Update/Uninstall menu; the tool catalog itself is [21 categories / 219 tools](file:///home/ghost/Documents/ghost/docs/TOOLS.md)).
+4. You land on the banner + prompt. The header line tells you what you have: OS, IP, and `22 categories · 219 active · 44 archived` (that count includes the built-in Update/Uninstall menu; the tool catalog itself is [21 categories / 219 tools](TOOLS.md)).
 
 5. Type `/help` for the command card, and `q` (or `/quit`, `Ctrl-D`) to leave.
 
